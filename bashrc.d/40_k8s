@@ -1,3 +1,5 @@
+[[ -t 1 ]] || return
+
 DEFAULT_MINIKUBE_PROFILE='1-31'
 
 if [ -x /usr/bin/minikube ]; then

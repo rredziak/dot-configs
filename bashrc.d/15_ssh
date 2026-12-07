@@ -1,3 +1,5 @@
+[[ -t 1 ]] || return
+
 AGTOPTS='-t8h'
 
 check_ssh_agent() {
